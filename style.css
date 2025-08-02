@@ -1,0 +1,23 @@
+legend {
+    text-align: center;
+    text-transform: uppercase;
+    text-decoration : underline;
+}
+
+form {
+    background-image: url("form.avif");
+    background-size : cover;
+    border : 5px solid black;
+}
+
+div {
+    text-align : center;
+    text-transform : uppercase;
+    position : relative;
+    right : 100px;
+
+}
+
+fieldset {
+    border-color : rgba(0,0,0,0);
+}
